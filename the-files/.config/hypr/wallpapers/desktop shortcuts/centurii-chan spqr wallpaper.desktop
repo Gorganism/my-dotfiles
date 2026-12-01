@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=centurii-chan spqr wallpaper
+Exec=/home/gorganism/.config/hypr/wallpapers/other/wall-switch-cspqr.sh
+# Exec=hyprctl hyprpaper reload , /home/gorganism/.config/hypr/koishi.jpg
+
+Type=Application
+Icon=kitty
+Categories=Network;
+Keywords=wallpaper;centurii-chan;century;hyprland;custom;
+Comment=hyprpaper centurii-chan-spqr.jpg

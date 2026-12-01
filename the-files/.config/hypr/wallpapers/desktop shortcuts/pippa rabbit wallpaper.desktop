@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=pippa rabbit wallpaper
+Exec=/home/gorganism/.config/hypr/wallpapers/phase/wall-switch-pippa-rabbit.sh
+# Exec=hyprctl hyprpaper reload , /home/gorganism/.config/hypr/koishi.jpg
+
+Type=Application
+Icon=kitty
+Categories=Network;
+Keywords=wallpaper;pippa;rabbit;centurii-chan;century;phase;phasecon;hyprland;custom;
+Comment=hyprpaper pippa-rabbit.jpg
